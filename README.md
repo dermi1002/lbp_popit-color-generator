@@ -68,6 +68,8 @@ Further instructions on how to use the program can be found in the Documents sec
 # Documents
 - [How To Use](docs/how_to_use.md)
 
+- [How To Use Codes](docs/how_to_use_codes.md) (WIP)
+
 - [How NetCheat Codes Work](docs/netcheat_pointer_codes.md)
 
 # To-do List
