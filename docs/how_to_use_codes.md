@@ -2,7 +2,7 @@
 
 <sub>Document written by dermi1002</sub>
 
-TODO: Flesh out the document for clarity and readability.
+TODO: Flesh out the document for correctness, clarity and readability.
 
 ## NetCheat
 
