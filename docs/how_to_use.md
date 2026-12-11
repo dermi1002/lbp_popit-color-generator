@@ -62,3 +62,7 @@ Second, there's a checkbox for prefixing game info. This feature is to add conve
 Third, there's a file type option which lists the three available color value formats to export in.
 
 Last, there's a "Save File" button, which won't prompt you to choose a location to save in, but rather saves the file according to everything you entered/chose in an instant.
+
+## Where to next?
+
+Once you're done with the program, you can move on to [applying your cheat codes in LBP](how_to_use_codes.md)!
