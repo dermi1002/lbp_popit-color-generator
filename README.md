@@ -100,4 +100,4 @@ Further instructions on how to use the program can be found in the Documents sec
 
 # Changelog
 
-Changes to the repository are documented in the [Changelog](.github/CHANGELOG.md) \(WIP\).
+Changes to the repository are documented in the [Changelog](./CHANGELOG.md) \(WIP\).
