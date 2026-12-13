@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Functionality that interacts with the 'Code Caption' text field in the `src/main.py` script's Export Tab class instance.
 - Changelog document (this file).
 - Contributing document.
+- Document covering how to use cheat codes in LBP PS3 (WIP) (`docs/how_to_use_codes.md`)
 
 ### Changed
 
